@@ -67,6 +67,10 @@ npm run build
 npm run preview
 ```
 
-## Customizing Content
+## Customising Content
 
 All menu items, prices, dietary badges, restaurant hours, contact details, and sample guest reflections can be edited in `src/data/restaurantData.ts`.
+
+WebPage:
+
+<img width="1470" height="779" alt="solis_re" src="https://github.com/user-attachments/assets/11c248b2-7370-4cf4-885d-82093908935d" />
